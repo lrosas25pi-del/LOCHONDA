@@ -1,0 +1,5 @@
+LUCHONDA PERÚ · CATÁLOGO AMPLIADO
+
+La app conserva sus emisoras predeterminadas y las que guardaste. En línea consulta el catálogo peruano de Radio Browser hasta 1000 resultados, ordenados por popularidad y filtrados por HTTPS y por señales que el catálogo no marca como caídas. Se muestran 100 emisoras por página para que el celular no tenga que dibujar todo de una vez.
+
+El catálogo puede variar y una señal puede caer después de su última revisión. Se conserva la lista local anterior como respaldo y tus emisoras favoritas no se eliminan.
