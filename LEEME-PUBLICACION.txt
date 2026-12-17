@@ -1,0 +1,9 @@
+Luchonda Perú — paquete PWA listo para GitHub Pages
+
+NO borres el repositorio. Descomprime este ZIP y reemplaza/sube todos sus archivos a la raíz del repositorio existente LuchondaPeru. Deja cada archivo al mismo nivel; no los pongas dentro de otra carpeta. Publica los cambios.
+
+Dirección publicada esperada: https://lrosas25pi-del.github.io/LuchondaPeru/
+
+Comprobación: el manifiesto debe abrirse en /manifest.webmanifest y mostrar dos iconos. Deben abrirse estas imágenes: /LuchondaPeru-icon-192.png y /LuchondaPeru-icon-512.png.
+
+Android: abre la URL de arriba en Chrome y elige ⋮ → Instalar. iPhone: abre la URL en Safari → Compartir → Añadir a pantalla de inicio.
